@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /events
+Disallow: /e/
+Disallow: /gallery/
+Disallow: /wall/
+Disallow: /checkout
+Disallow: /downloads/
+Disallow: /payments/
+Disallow: /media/
+Disallow: /login
+Disallow: /register
+Disallow: /verify-email
+Disallow: /reset-password
+Disallow: /cron-
+
+Sitemap: https://lahzaah.com/sitemap.xml

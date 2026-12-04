@@ -1,0 +1,21 @@
+# مجلد التخزين خارج public — أي وصول ويب مباشر مرفوض
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+
+# تعطيل تنفيذ أي سكربتات داخل التخزين
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+
+Options -Indexes -ExecCGI
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .phps .cgi .pl .py .rb .sh
+RemoveType .php .phtml .php3 .php4 .php5 .php7 .phps
+
+<FilesMatch "\.(?i:php|phtml|php\d|cgi|pl|py|rb|sh|htaccess)$">
+    Require all denied
+</FilesMatch>

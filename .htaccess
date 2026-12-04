@@ -1,0 +1,56 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # ── المسار القديم /lahdha على النطاق الجديد ───────────────────
+    # التطبيق انتقل من ismserv.com/lahdha إلى lahdha.ismserv.com.
+    # رموز QR والروابط المطبوعة قديمًا تحتوي البادئة /lahdha وهي غير
+    # موجودة على النطاق الجديد — نحذفها حتى تبقى تعمل.
+    RewriteCond %{HTTP_HOST} ^lahdha\.ismserv\.com$ [NC]
+    RewriteRule ^lahdha/(.*)$ /$1 [R=301,L]
+
+    # ── النطاق الجديد lahzaah.com هو الأساسي ─────────────────────
+    # نُحوّل النطاق القديم تحويلًا دائمًا حتى تبقى رموز QR المطبوعة تعمل
+    RewriteCond %{HTTP_HOST} ^lahdha\.ismserv\.com$ [NC]
+    RewriteRule ^ https://lahzaah.com%{REQUEST_URI} [R=301,L]
+
+    # ── المسار القديم → النطاق المخصص ────────────────────────────
+    # الأصول تُطلب بمسارات مطلقة من جذر النطاق، فتفشل على المسار
+    # القديم (404 لكل CSS/JS) — ومن بينها سكربت رمز الضيف الذي يحفظ
+    # هوية الزائر. لذا نوجّه المسار القديم إلى النطاق الجديد.
+    RewriteCond %{HTTP_HOST} ^(www\.)?ismserv\.com$ [NC]
+    RewriteRule ^(.*)$ https://lahdha.ismserv.com/$1 [R=301,L]
+
+    # خدّ الملفات الموجودة مباشرة (أصول داخل public/ وغيرها)
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # خدّ المجلدات التي تحتوي على index.php خاص بها (مثل public/)
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteCond %{REQUEST_FILENAME}/index.php -f
+    RewriteRule ^ - [L]
+
+    # الأصول تُقدَّم من public/assets مباشرة
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+
+    # أي شيء آخر → الواجهة الأمامية مع تمرير المسار المطلوب
+    RewriteRule ^(.*)$ public/index.php?__p=$1 [QSA,L]
+</IfModule>
+
+# إخفاء الملفات الحساسة — Apache 2.4
+<IfModule mod_authz_core.c>
+    <FilesMatch "^\.env|^composer\.(json|lock)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+# إخفاء الملفات الحساسة — Apache 2.2
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^\.env|^composer\.(json|lock)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>

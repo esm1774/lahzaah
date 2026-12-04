@@ -1,0 +1,15 @@
+.env
+/vendor/
+
+# كل ما يُنتجه التشغيل (صور، إيصالات، نسخ احتياطية، مفاتيح، أقفال) يبقى محليًا
+storage/**
+!storage/**/
+!storage/**/.gitkeep
+!storage/**/.htaccess
+
+.DS_Store
+lahdha-deploy.zip
+
+# بيانات اعتماد محلية — لا تُرفع
+.vscode/ftp.json
+csub.txt

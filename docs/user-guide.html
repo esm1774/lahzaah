@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دليل استخدام لحظة</title>
+<style>
+@font-face { font-family:'Cairo'; src:url('file:///Applications/XAMPP/xamppfiles/htdocs/lahdha/public/assets/fonts/cairo-arabic.woff2') format('woff2'); font-weight:400 800; }
+* { box-sizing:border-box; margin:0; padding:0; }
+@page { size:A4; margin:0; }
+body { font-family:'Cairo',sans-serif; color:#2b1b22; background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.page { width:210mm; height:297mm; padding:16mm 18mm; page-break-after:always; position:relative; overflow:hidden; background:#fff; }
+.page:last-child { page-break-after:auto; }
+.pink { color:#bf3560; }
+.brand { display:flex; align-items:center; gap:8px; font-weight:800; color:#9f264b; }
+.brand .logo { width:34px; height:34px; border-radius:10px; background:linear-gradient(135deg,#bf3560,#9f264b); color:#fff; display:flex; align-items:center; justify-content:center; font-size:17px; }
+h1 { font-size:40px; line-height:1.35; font-weight:800; }
+h2 { font-size:27px; font-weight:800; margin-bottom:6px; }
+h3 { font-size:17px; font-weight:800; margin-bottom:4px; }
+p { font-size:14px; line-height:1.9; color:#5b4b52; }
+.small { font-size:12px; color:#8a7b82; }
+.footer { position:absolute; bottom:8mm; right:18mm; left:18mm; display:flex; justify-content:space-between; font-size:9px; color:#a99aa1; border-top:1px solid #f0e4e8; padding-top:3mm; }
+.cover { background:linear-gradient(160deg,#fdf1f5 0%,#fff 55%,#fdf7ef 100%); }
+.chip { display:inline-flex; align-items:center; gap:6px; background:#fff; border:1px solid #f3d6df; color:#9f264b; padding:6px 12px; border-radius:999px; font-size:10px; font-weight:700; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
+.card { background:#fff; border:1px solid #f1e3e8; border-radius:16px; padding:7mm; }
+.soft { background:#fdf6f8; }
+.step { display:flex; gap:5mm; align-items:flex-start; margin-bottom:6mm; }
+.num { flex:0 0 auto; width:11mm; height:11mm; border-radius:50%; background:#bf3560; color:#fff; font-weight:800; font-size:12px; display:flex; align-items:center; justify-content:center; }
+ul { padding-right:5mm; }
+li { font-size:13.5px; line-height:1.9; color:#5b4b52; margin-bottom:1mm; }
+li::marker { color:#bf3560; }
+.badge { display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; border-radius:8px; padding:2px 8px; font-size:9.5px; font-weight:700; }
+.warn { background:#fffbeb; border:1px solid #fde68a; color:#92400e; border-radius:12px; padding:4mm; font-size:11px; line-height:1.8; }
+.section-tag { font-size:10px; font-weight:800; color:#bf3560; letter-spacing:.5px; margin-bottom:4px; }
+</style>
+</head>
+<body>
+
+<!-- الغلاف -->
+<div class="page cover">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:22mm; text-align:center;">
+    <div class="chip">دليل الاستخدام المصور</div>
+    <h1 style="margin-top:8mm;">كل صور حفلك<br><span class="pink">في لحظة واحدة</span></h1>
+    <p style="max-width:120mm; margin:5mm auto 0;">دليل مبسط للمنظم والضيف: كيف تنشئ فعاليتك، تشارك رمز QR، تستلم الصور، وتحمّل أرشيفك قبل انتهاء المدة.</p>
+    <div style="margin-top:8mm;">
+      <svg width="300" height="240" viewBox="0 0 300 240" fill="none">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c9d6"/><stop offset="1" stop-color="#bf3560"/></linearGradient></defs>
+        <circle cx="150" cy="125" r="95" fill="#fdf1f5"/>
+        <rect x="108" y="55" width="84" height="150" rx="18" fill="#241820"/>
+        <rect x="115" y="64" width="70" height="128" rx="12" fill="#fff"/>
+        <rect x="128" y="80" width="44" height="44" rx="6" fill="#241820"/>
+        <rect x="136" y="88" width="10" height="10" fill="#fff"/><rect x="154" y="88" width="10" height="10" fill="#fff"/>
+        <rect x="136" y="106" width="10" height="10" fill="#fff"/><rect x="154" y="106" width="10" height="10" fill="#fff"/>
+        <rect x="128" y="132" width="44" height="7" rx="3.5" fill="#f3d6df"/>
+        <rect x="136" y="145" width="28" height="7" rx="3.5" fill="#f3d6df"/>
+        <circle cx="84" cy="96" r="17" fill="#f0c9a8"/><path d="M67 150c0-17 8-26 17-26s17 9 17 26v26H67z" fill="url(#g1)"/>
+        <circle cx="216" cy="96" r="17" fill="#e8b48f"/><path d="M199 150c0-17 8-26 17-26s17 9 17 26v26h-34z" fill="#e8a8bd"/>
+        <path d="M60 58l12-12M246 60l-10-12M52 110h-14M262 108h14" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="95" cy="42" r="3" fill="#d4af37"/><circle cx="214" cy="36" r="4" fill="#bf3560"/><circle cx="236" cy="70" r="2.5" fill="#d4af37"/>
+      </svg>
+    </div>
+  </div>
+  <div class="footer"><span>دليل الاستخدام — الإصدار 1.0</span><span>lahzaah.com</span></div>
+</div>
+
+<!-- كيف تعمل -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;">
+    <div class="section-tag">نظرة عامة</div>
+    <h2>كيف تعمل المنصة؟</h2>
+    <p>ثلاث خطوات فقط: أنشئ فعاليتك، شارك رمز QR مع الضيوف، ثم استلم الصور.</p>
+  </div>
+  <div style="display:flex; justify-content:space-between; margin-top:10mm; text-align:center;">
+    <div style="width:31%;">
+      <svg width="120" height="120" viewBox="0 0 120 120"><rect x="14" y="26" width="92" height="62" rx="10" fill="#fdf1f5" stroke="#e8b7c6" stroke-width="2"/><rect x="24" y="36" width="72" height="42" rx="4" fill="#fff"/><path d="M42 92h36M52 88v8M68 88v8" stroke="#bf3560" stroke-width="3" stroke-linecap="round"/><path d="M36 50h30M36 58h20" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/><circle cx="82" cy="56" r="8" fill="#f6c9d6"/></svg>
+      <h3>1) أنشئ فعاليتك</h3><p class="small">من لوحة التحكم في دقيقة.</p>
+    </div>
+    <div style="width:31%;">
+      <svg width="120" height="120" viewBox="0 0 120 120"><rect x="34" y="16" width="52" height="88" rx="10" fill="#241820"/><rect x="39" y="22" width="42" height="76" rx="6" fill="#fff"/><rect x="47" y="34" width="26" height="26" rx="4" fill="#241820"/><rect x="52" y="39" width="6" height="6" fill="#fff"/><rect x="62" y="39" width="6" height="6" fill="#fff"/><rect x="52" y="49" width="6" height="6" fill="#fff"/><rect x="62" y="49" width="6" height="6" fill="#fff"/><path d="M47 76h26M53 84h14" stroke="#f3d6df" stroke-width="3" stroke-linecap="round"/><circle cx="92" cy="42" r="9" fill="#d4af37" opacity=".8"/></svg>
+      <h3>2) شارك QR</h3><p class="small">رابط واحد أو بطاقة مطبوعة.</p>
+    </div>
+    <div style="width:31%;">
+      <svg width="120" height="120" viewBox="0 0 120 120"><rect x="22" y="44" width="76" height="52" rx="8" fill="#fdf1f5" stroke="#e8b7c6" stroke-width="2"/><path d="M60 44V28" stroke="#bf3560" stroke-width="3"/><path d="M48 34l12-10 12 10" fill="none" stroke="#bf3560" stroke-width="3" stroke-linecap="round"/><rect x="34" y="56" width="20" height="16" rx="3" fill="#d4af37"/><rect x="62" y="56" width="24" height="6" rx="3" fill="#e8b7c6"/><rect x="62" y="68" width="16" height="6" rx="3" fill="#e8b7c6"/></svg>
+      <h3>3) استلم الصور</h3><p class="small">معرض + جدار حي + ZIP.</p>
+    </div>
+  </div>
+  <div class="card soft" style="margin-top:12mm;">
+    <h3>ماذا تحتاج قبل البدء؟</h3>
+    <ul><li>حساب على الموقع (بريد + كلمة مرور).</li><li>تاريخ الفعالية واسمها.</li><li>تحويل بنكي لتفعيل التصريح (49 ر.س).</li></ul>
+  </div>
+  <div class="warn" style="margin-top:8mm;">نصيحة: جهّز الفعالية قبل يومين على الأقل، واطبع بطاقة QR وجرّب مسحها من جوالين مختلفين.</div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>2</span></div>
+</div>
+
+<!-- للمنظم: إنشاء فعالية -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للمنظم</div><h2>إنشاء الفعالية</h2><p>من لوحة التحكم: «فعالياتي» ← «فعالية جديدة».</p></div>
+  <div class="grid2" style="margin-top:8mm;">
+    <div class="card">
+      <h3>املأ البيانات</h3>
+      <ul><li>اسم الفعالية (يظهر في البطاقة).</li><li>التاريخ (لحساب فترة الرفع).</li><li>صورة الغلاف (اختيارية).</li><li>تفعيل الجدار الحي + رمز مرور.</li><li>تفعيل سجل الضيوف.</li></ul>
+    </div>
+    <div class="card" style="display:flex;align-items:center;justify-content:center;">
+      <svg width="200" height="170" viewBox="0 0 200 170"><rect x="22" y="34" width="120" height="78" rx="10" fill="#241820"/><rect x="30" y="42" width="104" height="62" rx="5" fill="#fff"/><rect x="40" y="52" width="54" height="7" rx="3.5" fill="#f3d6df"/><rect x="40" y="66" width="80" height="6" rx="3" fill="#f7e6ec"/><rect x="40" y="78" width="64" height="6" rx="3" fill="#f7e6ec"/><rect x="40" y="90" width="38" height="6" rx="3" fill="#bf3560"/><rect x="132" y="104" width="48" height="30" rx="15" fill="#bf3560"/><path d="M146 119h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="168" cy="60" r="16" fill="#d4af37" opacity=".75"/></svg>
+    </div>
+  </div>
+  <div class="warn" style="margin-top:8mm;">لا تنسَ تفعيل «الرفع» و«الجدار» قبل الحفل — يمكنك تعديلها لاحقًا من صفحة الفعالية.</div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>3</span></div>
+</div>
+
+<!-- تفعيل التصريح -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للمنظم</div><h2>تفعيل التصريح (الدفع)</h2><p>التصريح يفتح كل المزايا لفعالية واحدة: رفع حتى 1000 صورة، جدار حي، سجل ضيوف، وتحميل ZIP.</p></div>
+  <div class="step"><div class="num">1</div><div><h3>افتح صفحة الدفع</h3><p class="small">من صفحة الفعالية ← «تفعيل التصريح».</p></div></div>
+  <div class="step"><div class="num">2</div><div><h3>حوّل 49 ر.س</h3><p class="small">عبر STC Bank على الرقم <strong dir="ltr">0507949591</strong> أو تحويل بنكي (IBAN). اكتب <strong>الرمز المرجعي</strong> في الملاحظات.</p></div></div>
+  <div class="step"><div class="num">3</div><div><h3>ارفع الإيصال</h3><p class="small">صورة أو PDF + رقم عملية التحويل، ووافق على الشروط.</p></div></div>
+  <div class="step"><div class="num">4</div><div><h3>انتظر الاعتماد</h3><p class="small">خلال ساعات العمل — يصلك بريد بالتفعيل والفاتورة.</p></div></div>
+  <div style="display:flex;justify-content:center;margin-top:6mm;">
+    <svg width="300" height="130" viewBox="0 0 300 130"><rect x="30" y="24" width="240" height="82" rx="14" fill="#fdf6f8" stroke="#f1d7e0"/><rect x="52" y="42" width="52" height="32" rx="6" fill="#d4af37"/><circle cx="78" cy="58" r="10" fill="#f6e6b8"/><path d="M124 48h84M124 60h60M124 72h72" stroke="#e6bcc9" stroke-width="5" stroke-linecap="round"/><circle cx="240" cy="66" r="18" fill="#bf3560"/><path d="M234 66l5 5 9-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+  </div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>4</span></div>
+</div>
+
+<!-- بطاقة QR -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للمنظم</div><h2>بطاقة QR للطباعة</h2><p>من صفحة الفعالية ← «بطاقة QR للطباعة» ← اختر القالب (زفاف/تخرج/مولود/افتتاح/معرض/برنامج/اجتماع) ← حمّل PNG واطبعها.</p></div>
+  <div style="display:flex;justify-content:center;margin-top:6mm;">
+    <svg width="280" height="200" viewBox="0 0 280 200"><rect x="30" y="10" width="130" height="180" rx="8" fill="#fff" stroke="#e8d3da"/><rect x="42" y="24" width="106" height="34" rx="4" fill="#fdf1f5"/><rect x="46" y="30" width="46" height="6" rx="3" fill="#bf3560"/><rect x="46" y="42" width="70" height="5" rx="2.5" fill="#e8b7c6"/><rect x="60" y="72" width="70" height="70" rx="6" fill="#241820"/><rect x="70" y="82" width="16" height="16" fill="#fff"/><rect x="104" y="82" width="16" height="16" fill="#fff"/><rect x="70" y="116" width="16" height="16" fill="#fff"/><rect x="92" y="104" width="10" height="10" fill="#fff"/><rect x="104" y="116" width="10" height="10" fill="#fff"/><circle cx="200" cy="80" r="26" fill="#f0c9a8"/><path d="M174 170c0-28 12-42 26-42s26 14 26 42v20h-52z" fill="#e8a8bd"/><path d="M212 74c8-14 22-14 28-6" stroke="#241820" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+  </div>
+  <div class="card soft" style="margin-top:5mm;"><h3>للطباعة المثالية</h3><ul><li>مقاس A5 أو A4، ورمز QR لا يقل عن 3 سم.</li><li>جرّب مسح البطاقة من جوالين قبل الطباعة.</li><li>حمّل PNG بدقة عالية (2480×3508).</li></ul></div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>5</span></div>
+</div>
+
+<!-- الجدار والمراجعة -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للمنظم</div><h2>الجدار الحي + المراجعة + ZIP</h2></div>
+  <div class="grid2" style="margin-top:6mm;">
+    <div class="card"><h3>الجدار الحي</h3><p class="small">افتح «الجدار الحي» على شاشة الحفل وأدخل رمز المرور مرة واحدة. تظهر الصور الجديدة تلقائيًا بتأثيرات انتقال.</p></div>
+    <div class="card"><h3>المراجعة</h3><p class="small">من «المراجعة العامة» اعتمد الصور والرسائل. لا تظهر للضيوف إلا بعد الاعتماد.</p></div>
+    <div class="card"><h3>أرشيف ZIP</h3><p class="small">«تحميل كل الصور» ← طلب أرشيف ← يصلك بريد عند الجاهزية ← حمّل الرابط.</p></div>
+    <div class="card" style="display:flex;align-items:center;justify-content:center;">
+      <svg width="150" height="120" viewBox="0 0 150 120"><rect x="16" y="16" width="118" height="76" rx="8" fill="#241820"/><rect x="22" y="22" width="106" height="64" rx="4" fill="#fff"/><rect x="30" y="30" width="26" height="26" rx="3" fill="#f6c9d6"/><rect x="62" y="30" width="26" height="26" rx="3" fill="#d4af37" opacity=".7"/><rect x="94" y="30" width="26" height="26" rx="3" fill="#e8b7c6"/><rect x="30" y="62" width="26" height="18" rx="3" fill="#f7e6ec"/><rect x="62" y="62" width="26" height="18" rx="3" fill="#f7e6ec"/><rect x="94" y="62" width="26" height="18" rx="3" fill="#f7e6ec"/></svg>
+    </div>
+  </div>
+  <div class="warn" style="margin-top:8mm;">بعد الحفلة: اعتمد كل الصور المتبقية، ثم أبلغ العميل بتحميل ZIP قبل انتهاء فترة التحميل (30 يومًا).</div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>6</span></div>
+</div>
+
+<!-- للضيف -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للضيف</div><h2>امسح، سجّل، وارفع</h2></div>
+  <div class="step"><div class="num">1</div><div><h3>امسح رمز QR</h3><p class="small">من كاميرا الجوال — بلا تطبيق.</p></div></div>
+  <div class="step"><div class="num">2</div><div><h3>أدخل اسمك ورمزك</h3><p class="small">اسمك يظهر مع صورك، ورمز من 4 أرقام يحمي خصوصيتك.</p></div></div>
+  <div class="step"><div class="num">3</div><div><h3>ارفع صورك</h3><p class="small">اختر صورة أو التقطها مباشرة، وستظهر بعد موافقة المضيف.</p></div></div>
+  <div class="step"><div class="num">4</div><div><h3>شارك رسالة</h3><p class="small">اكتب تهنئة أو سجّل رسالة صوتية تظهر في سجل الضيوف بعد الاعتماد.</p></div></div>
+  <div style="display:flex;justify-content:center;margin-top:4mm;">
+    <svg width="260" height="130" viewBox="0 0 260 130"><circle cx="70" cy="62" r="30" fill="#f0c9a8"/><path d="M38 130c0-28 14-42 32-42s32 14 32 42z" fill="#e8a8bd"/><path d="M100 58c16-10 32-10 48 0" stroke="#bf3560" stroke-width="3" fill="none"/><rect x="146" y="30" width="54" height="80" rx="10" fill="#241820"/><rect x="151" y="36" width="44" height="68" rx="6" fill="#fff"/><rect x="158" y="44" width="30" height="30" rx="4" fill="#241820"/><rect x="163" y="49" width="7" height="7" fill="#fff"/><rect x="175" y="49" width="7" height="7" fill="#fff"/><rect x="163" y="60" width="7" height="7" fill="#fff"/><circle cx="210" cy="92" r="12" fill="#bf3560"/><path d="M205 92l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+  </div>
+  <div class="grid2" style="margin-top:10mm;">
+    <div class="card soft"><h3>أين أجد صوري؟</h3><p class="small">في تبويب «صوري» داخل صفحة الفعالية — تظهر الصور المعتمدة فقط.</p></div>
+    <div class="card soft"><h3>لماذا لا تظهر فورًا؟</h3><p class="small">المضيف يراجع الصور أولًا؛ بعد الاعتماد تظهر في المعرض والجدار.</p></div>
+  </div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>7</span></div>
+</div>
+
+<!-- رسائل + نصائح -->
+<div class="page">
+  <div class="brand"><span class="logo">◉</span> لحظة</div>
+  <div style="margin-top:8mm;"><div class="section-tag">للمنظم</div><h2>سجل الضيوف</h2><p>رسائل نصية وصوتية من الضيوف — تظهر بعد اعتمادك فقط. يمكنك الاستماع للرسائل الصوتية من «المراجعة العامة».</p></div>
+  <div style="display:flex;justify-content:center;margin-top:4mm;">
+    <svg width="260" height="120" viewBox="0 0 260 120"><rect x="20" y="18" width="130" height="60" rx="14" fill="#fdf1f5" stroke="#f1d7e0"/><rect x="32" y="30" width="80" height="6" rx="3" fill="#e8b7c6"/><rect x="32" y="44" width="60" height="6" rx="3" fill="#e8b7c6"/><rect x="32" y="58" width="40" height="6" rx="3" fill="#bf3560"/><rect x="120" y="48" width="120" height="56" rx="14" fill="#ecfdf5" stroke="#a7f3d0"/><path d="M136 66h50M136 78h34" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round"/><circle cx="222" cy="78" r="12" fill="#10b981"/><path d="M218 78l4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+  </div>
+  <div class="grid2" style="margin-top:8mm;">
+    <div class="card soft"><h3>نصائح للمنظم</h3><ul><li>اطبع بطاقة QR واحدة لكل طاولة.</li><li>فعّل الجدار قبل وصول الضيوف.</li><li>راجع الصور دوريًا أثناء الحفل.</li></ul></div>
+    <div class="card soft"><h3>تذكير مهم</h3><ul><li>المحتوى يُحذف بعد 30 يومًا من انتهاء الرفع.</li><li>حمّل ZIP قبل الموعد.</li><li>يمكن طلب تمديد فترة التحميل.</li></ul></div>
+  </div>
+  <div class="warn" style="margin-top:8mm;">هل تحتاج مساعدة؟ واتساب <strong dir="ltr">0507949591</strong> — البريد admin@lahzaah.com</div>
+  <div class="footer"><span>لحظة — دليل الاستخدام</span><span>8</span></div>
+</div>
+
+</body>
+</html>

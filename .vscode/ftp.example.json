@@ -1,0 +1,17 @@
+{
+  "name": "example.com",
+  "host": "FTP_HOST_HERE",
+  "protocol": "ftp",
+  "port": 21,
+  "username": "FTP_USER_HERE",
+  "password": "FTP_PASSWORD_HERE",
+  "remotePath": "/",
+  "secure": true,
+  "passive": true,
+  "uploadOnSave": false,
+  "watcher": {
+    "files": "**/*",
+    "autoUpload": false,
+    "autoDelete": false
+  }
+}

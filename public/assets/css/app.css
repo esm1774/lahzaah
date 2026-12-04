@@ -1,0 +1,132 @@
+/* أنماط مخصصة تكمّل Tailwind */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    text-rendering: optimizeLegibility;
+}
+
+/* تحسين عرض الأرقام */
+.tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+/* تنعيم بطاقات الأسعار */
+#plans .grid > div {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* تفاصيل الأسئلة الشائعة */
+details[open] summary i {
+    transform: rotate(180deg);
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+/* ─────────── الجدار الحي ─────────── */
+
+/* ── طبقات العرض والانتقالات ── */
+#wall-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wall-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    border-radius: 14px;
+    filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.55));
+    transition:
+        opacity 0.8s ease,
+        transform 0.95s cubic-bezier(0.22, 0.61, 0.36, 1),
+        filter 0.95s ease;
+    will-change: opacity, transform, filter;
+}
+
+.wall-layer.is-visible {
+    opacity: 1;
+    transform: none;
+    filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.55));
+}
+
+/* دخول: تكبير */
+.wall-fx-zoom { transform: scale(1.09); }
+
+/* دخول: انزلاق من اليمين/اليسار */
+.wall-fx-slide-right { transform: translateX(8%); }
+.wall-fx-slide-left  { transform: translateX(-8%); }
+
+/* دخول: ضبابية تتضح */
+.wall-fx-blur {
+    filter: blur(16px) drop-shadow(0 25px 45px rgba(0, 0, 0, 0.55));
+    transform: scale(1.05);
+}
+
+/* خروج: تلاشي مع تصغير خفيف */
+.wall-fx-out-zoom { transform: scale(0.95); }
+
+/* خروج: انزلاق للجهة المقابلة */
+.wall-fx-out-slide-left  { transform: translateX(-7%); }
+.wall-fx-out-slide-right { transform: translateX(7%); }
+
+/* خروج: ضبابية */
+.wall-fx-out-blur {
+    filter: blur(12px) drop-shadow(0 25px 45px rgba(0, 0, 0, 0.55));
+    transform: scale(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wall-layer {
+        transition: opacity 0.5s ease;
+    }
+
+    .wall-fx-zoom,
+    .wall-fx-slide-right,
+    .wall-fx-slide-left,
+    .wall-fx-blur {
+        transform: none;
+        filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.55));
+    }
+}
+
+/* انزلاق الرسائل الجديدة */
+@keyframes wall-slide {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wall-slide {
+    animation: wall-slide 0.45s ease-out both;
+}
+
+/* شريط تمرير داكن لسجل الضيوف */
+#wall-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+#wall-messages::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#wall-messages::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 999px;
+}
